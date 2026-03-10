@@ -1,0 +1,5 @@
+{
+  "name": "Retail Demand Forecasting System",
+  "description": "A machine learning-powered system to predict product demand based on historical sales, promotions, and seasonal trends.",
+  "requestFramePermissions": []
+}
